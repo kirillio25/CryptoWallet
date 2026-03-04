@@ -1,0 +1,5 @@
+<?php
+
+// – createTransaction()
+// – signTransaction()
+// – verifyTransaction()

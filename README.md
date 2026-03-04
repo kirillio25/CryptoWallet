@@ -1,4 +1,4 @@
-# CryptoWallet
+# Crypto wallet
 
 ![Blockchain](https://img.shields.io/badge/Blockchain-Simulated-black?style=for-the-badge&logo=bitcoin)
 ![P2P](https://img.shields.io/badge/P2P-Transfers-blue?style=for-the-badge)
@@ -6,6 +6,17 @@
 ![CriptoWalet](https://img.shields.io/badge/CriptoWalet-DeFi_P2P-0ea5e9?style=for-the-badge&logo=ethereum&logoColor=white)
 
 ## О проекте 
+
+
+Система не доделана, оставлена на потом 
+
+
+
+
+
+
+
+
 
 Crypto Wallet P2P — это веб-приложение криптовалютного кошелька с возможностью перевода средств между пользователями внутри системы.
 
